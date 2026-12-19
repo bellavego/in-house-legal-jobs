@@ -18,7 +18,7 @@ Quick answers with live counts: [who is hiring in finance and law right now](htt
 |---|---|---|---|---|---|
 | *Members only* | Attorney, Investment Banking | NY | 0-2 yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | *Members only* | Legal Technology & AI Attorney - Tech & Innovation | Century City +more | 4+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
-| *Members only* | Assistant General Counsel, Legal Transactions AI Enablement - | Mountain View | 10+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
+| *Members only* | Assistant General Counsel, Legal Transactions AI Enablement | Mountain View | 10+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | *Members only* | LGL-Legal Counsel | Mumbai | 3+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | *Members only* | LGL-Legal Counsel | Mumbai | 5+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | *Members only* | Interim Risk Management Counsel | New York | 10+ yrs | 2026-12-18 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
@@ -80,7 +80,7 @@ Quick answers with live counts: [who is hiring in finance and law right now](htt
 | *Members only* | Partner Attorney | Seattle | 10+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | *Members only* | Partner Attorney - General Liability & Trucking Defense | Sandy Springs | 10+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | *Members only* | Worker's Compensation Attorney | Glendale | 0-2 yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
-| *Members only* | Senior Assistant General Counsel - Privacy, Data Innovation & Protection - | Mountain View | 5+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
+| *Members only* | Senior Assistant General Counsel - Privacy, Data Innovation & Protection | Mountain View | 5+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | *Members only* | LGL-Legal Counsel-Intern | Mumbai | Intern | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | *Members only* | LGL-Legal Counsel | Mumbai | 6+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | *Members only* | Senior Counsel, Corporate | NY-New York | 3+ yrs | 2026-12-17 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
