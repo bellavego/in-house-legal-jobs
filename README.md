@@ -1,6 +1,6 @@
 # In-House Legal and General Counsel Jobs
 
-**406 open roles at 163 employers** · updated December 22, 2026
+**406 open roles at 163 employers** · updated December 23, 2026
 
 In-house counsel, legal operations and general counsel office roles at companies, banks and asset managers.
 
@@ -8,7 +8,7 @@ Every row is read from the employer's own careers site, not a repost aggregator,
 
 **Most openings right now:** Quintairos Prieto (48), Lewis Brisbois (15), Travelers (13), Boutique Recruiting (via Boutique Recruiting) (12), Beacon Hill Staffing Group (via Beacon Hill Staffing) (10), Allstate (8), Thomson Reuters (8), JPMorgan Chase (8)
 
-**48 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs).
+**47 of these were posted in the last 3 days.** They show as *New: members* below: members see the firm and apply link the day a role posts, while the first applications are still being read. [Try it free for 7 days](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs).
 
 **Get your best matches by email, free, no card:** [pick your area and city](https://www.bellavego.com/law/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs).
 
@@ -82,7 +82,7 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | *Members only* | Vice President, Associate General Counsel | 05555 - Casa Del Mundo Office (Denver HQ | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | *Members only* | Senior Counsel, Digital Assets & Product Commercialization | Miami | 3+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | *Members only* | Assoc General Counsel, Law Leasing | Chicago | 5+ yrs | 2026-12-21 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
-| *Members only* | Mid-Senior Level Wage & Hour Associate Attorney | Denver | 4+ yrs | 2026-12-20 | [New: members](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
+| [Boutique Recruiting (via Boutique Recruiting)](https://www.bellavego.com/firms/boutique-recruiting-via-boutique-recruiting?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) | Mid-Senior Level Wage & Hour Associate Attorney | Denver | 4+ yrs | 2026-12-20 | [Apply](https://www.bellavego.com/jobs/boutique-recruiting-via-boutique-recruit-mid-senior-level-wage-hour-associate-attorney-6158bc1?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | Primerica | Senior Legal Counsel | Duluth | 2+ yrs | 2026-12-19 | [Apply](https://www.bellavego.com/jobs/primerica-senior-legal-counsel-e919637?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | [Allstate](https://www.bellavego.com/firms/allstate?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) | Business Law Attorney Manager - San Francisco, CA | San Francisco - Montgomery Street | 4+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/allstate-business-law-attorney-manager-san-francisco-ca-569d255?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
 | Wilmington Trust | Assistant General Counsel - Equipment Finance (Hybrid in Buffalo, NY or Philadelphia, PA) | Buffalo +more | 4+ yrs | 2026-12-18 | [Apply](https://www.bellavego.com/jobs/wilmington-trust-assistant-general-counsel-equipment-finance-hybrid-in-buffalo-ny-or-ph-e7e93dc?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs) |
