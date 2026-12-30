@@ -2,32 +2,51 @@
 
 In-house counsel, legal operations and general counsel office roles at companies, banks and asset managers.
 
-**How to open a role**
+**370 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/law/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-search).
 
-1. Click its title, or the link at the end of its row. That opens the role's page on BellAveGo, and Apply there takes you to the original posting. No account needed.
-2. A role is free for everyone once it is three days old. 8 roles on this list are newer than that, so the employer is hidden until the date shown. Members see them now: [7-day trial](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-trial), card needed, then $17 a month.
-3. Other lists. **Finance:** [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). **Law:** [Law firm jobs](https://github.com/bellavego/law-firm-attorney-jobs), [Entry-level legal jobs](https://github.com/bellavego/entry-level-legal-jobs). **Real estate:** [Real estate finance jobs](https://github.com/bellavego/real-estate-finance-jobs).
+Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (8)](#new-in-the-last-3-days-8)
 
-**395 open postings from 200 employers on our board** (378 different jobs; some are posted once per office) · updated December 29, 2026, once a day · [search and filter them](https://www.bellavego.com/law/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.search)
+**Closing in the next 7 days (8 jobs)**
+
+- **Dec 31** · [Assistant General Counsel](https://www.bellavego.com/jobs/us-bank-assistant-general-counsel-2ac64e3?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · US Bank · Minneapolis, MN +3
+- **Dec 31** · [FERC Attorney](https://www.bellavego.com/jobs/xcel-energy-ferc-attorney-0d9edc9?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · Xcel Energy · Washington, DC
+- **Dec 31** · [Director, Product Counsel - Atlanta or New York](https://www.bellavego.com/jobs/western-union-director-product-counsel-atlanta-or-new-york-d23b7c5?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · Western Union · Atlanta, GA +1
+- **Dec 31** · [Attorney, Merchant Solutions Business](https://www.bellavego.com/jobs/fiserv-attorney-merchant-solutions-business-c2196eb?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · Fiserv · Wilmington, DE +1 · [1 more at Fiserv](https://www.bellavego.com/firms/fiserv?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing-more)
+- **Jan 4** · [Senior Counsel, Cybersecurity, AI, National Security & Privacy](https://www.bellavego.com/jobs/aep-senior-counsel-cybersecurity-ai-national-security-privacy-f2144f1?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · AEP · Columbus, OH · 1 more in the tables below
+- [More closing dates](#more-closing-dates)
+
+**Newest free jobs**
+
+- [Counsel, Employment](https://www.bellavego.com/jobs/coinbase-counsel-employment-6bfbc67?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · Coinbase · Remote · posted Dec 24
+- [Senior Attorney, Mid-Pacific Office](https://www.bellavego.com/jobs/earthjustice-senior-attorney-mid-pacific-office-911cd95?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · Earthjustice · Honolulu, HI · posted Dec 24
+- [General Counsel Corporate Secretary](https://www.bellavego.com/jobs/innovation-works-general-counsel-corporate-secretary-df62ac3?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · Innovation Works · Pittsburgh, PA · posted Dec 24
+- [Associate Supervising Attorney](https://www.bellavego.com/jobs/nylag-associate-supervising-attorney-aeb52df?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · NYLAG · New York, NY · posted Dec 24
+- [Senior Counsel](https://www.bellavego.com/jobs/fiserv-senior-counsel-60a2f1b?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · Fiserv · Omaha, NE · posted Dec 24
+
+**Members can open 8 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-new) or [the titles below](#new-in-the-last-3-days-8). 7-day trial, card needed, then $17 a month.
+
+**Closest lists:** [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
+
+**395 open postings from 200 employers on our board** (378 different jobs; some are posted once per office).
 
 **Employers with the most open roles:** Travelers (11), Allstate (9), Thomson Reuters (9), Earthjustice (8), JPMorgan Chase (8), Marshall Dennehey (7). 230 postings state pay and 17 state a closing date.
 
-Jump to: [Closing soonest](#closing-soonest) · [New in the last 3 days (8)](#new-in-the-last-3-days-8)
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/in-house-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
 
-## Closing soonest
+## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Dec 31 | Fiserv | [Attorney, Merchant Solutions Business](https://www.bellavego.com/jobs/fiserv-attorney-merchant-solutions-business-c2196eb?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing)<br>[Privacy & AI Senior Counsel](https://www.bellavego.com/jobs/fiserv-privacy-ai-senior-counsel-2df81c4?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
-| Dec 31 | US Bank | [Assistant General Counsel](https://www.bellavego.com/jobs/us-bank-assistant-general-counsel-2ac64e3?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
-| Dec 31 | Western Union | [Director, Product Counsel - Atlanta or New York](https://www.bellavego.com/jobs/western-union-director-product-counsel-atlanta-or-new-york-d23b7c5?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
-| Dec 31 | Xcel Energy | [FERC Attorney](https://www.bellavego.com/jobs/xcel-energy-ferc-attorney-0d9edc9?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
-| Jan 4 | AEP | [Senior Counsel, Cybersecurity, AI, National Security & Privacy](https://www.bellavego.com/jobs/aep-senior-counsel-cybersecurity-ai-national-security-privacy-f2144f1?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing)<br>[Senior Counsel - Real Estate](https://www.bellavego.com/jobs/aep-senior-counsel-real-estate-fd9be2d?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
 | Jan 4 | Duke Energy | [Associate General Counsel - Enterprise Regulatory Legal Support](https://www.bellavego.com/jobs/duke-energy-associate-general-counsel-enterprise-regulatory-legal-support-aea7e42?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
 | Jan 8 | Thomson Reuters | [Sales Executive, CoCounsel Legal](https://www.bellavego.com/jobs/thomson-reuters-sales-executive-cocounsel-legal-db25b56?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
 | Jan 9 | Dow | [Counsel - Environmental, Health & Safety](https://www.bellavego.com/jobs/dow-counsel-environmental-health-safety-4d3579c?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
+| Jan 9 | Perkins Coie | [Conflicts Attorney](https://www.bellavego.com/jobs/perkins-coie-conflicts-attorney-a653a90?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing)<br>[Conflicts Attorney](https://www.bellavego.com/jobs/perkins-coie-conflicts-attorney-a23265a?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
+| Jan 22 | BMO Capital Markets | [Senior Legal Counsel - Employment, Benefits and Compensation](https://www.bellavego.com/jobs/bmo-capital-markets-senior-legal-counsel-employment-benefits-and-compensation-612f95b?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
+| Jan 22 | Energy Transfer | [Senior Counsel](https://www.bellavego.com/jobs/energy-transfer-senior-counsel-57ba879?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing)<br>[Sr Counsel](https://www.bellavego.com/jobs/energy-transfer-sr-counsel-47315b3?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
+| Jan 31 | Fiserv | [Managing Counsel, Privacy](https://www.bellavego.com/jobs/fiserv-managing-counsel-privacy-69287ea?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
+| Apr 2 | Sullivan and Cromwell | [Visiting Lawyer Program (September 2027 - May 2028)](https://www.bellavego.com/jobs/sullivan-and-cromwell-visiting-lawyer-program-september-2027-may-2028-1c8e989?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing) |
 
-Dates are the ones employers state in their own postings; most state none. Later dates are marked in the tables below. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.deadlines).
+Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.deadlines).
 
 ## Open now
 
