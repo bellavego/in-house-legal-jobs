@@ -2,30 +2,28 @@
 
 In-house counsel, legal operations and general counsel office roles at companies, banks and asset managers.
 
-**380 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-search).
+**380 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (8)](#new-in-the-last-3-days-8)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 8 newest roles here now ([titles](#new-in-the-last-3-days-8)).
 
 **Closing in the next 7 days (8 jobs)**
 
-- **Dec 31** · [Assistant General Counsel](https://www.bellavego.com/jobs/us-bank-assistant-general-counsel-2ac64e3?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · US Bank · Minneapolis, MN +3
-- **Dec 31** · [FERC Attorney](https://www.bellavego.com/jobs/xcel-energy-ferc-attorney-0d9edc9?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · Xcel Energy · Washington, DC
-- **Dec 31** · [Director, Product Counsel - Atlanta or New York](https://www.bellavego.com/jobs/western-union-director-product-counsel-atlanta-or-new-york-d23b7c5?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · Western Union · Atlanta, GA +1
+- **Dec 31** · [Assistant General Counsel](https://www.bellavego.com/jobs/us-bank-assistant-general-counsel-2ac64e3?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · US Bank · Minneapolis, MN +3 · $154K-$181K a year
+- **Dec 31** · [FERC Attorney](https://www.bellavego.com/jobs/xcel-energy-ferc-attorney-0d9edc9?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · Xcel Energy · Washington, DC · $148K-$220K a year
+- **Dec 31** · [Director, Product Counsel - Atlanta or New York](https://www.bellavego.com/jobs/western-union-director-product-counsel-atlanta-or-new-york-d23b7c5?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · Western Union · Atlanta, GA +1 · $170K-$225K a year
 - **Dec 31** · [Attorney, Merchant Solutions Business](https://www.bellavego.com/jobs/fiserv-attorney-merchant-solutions-business-c2196eb?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · Fiserv · Wilmington, DE +1 · [1 more at Fiserv](https://www.bellavego.com/firms/fiserv?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.closing-more)
-- **Jan 4** · [Senior Counsel, Cybersecurity, AI, National Security & Privacy](https://www.bellavego.com/jobs/aep-senior-counsel-cybersecurity-ai-national-security-privacy-f2144f1?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · AEP · Columbus, OH · 1 more in the tables below
+- **Jan 4** · [Senior Counsel, Cybersecurity, AI, National Security & Privacy](https://www.bellavego.com/jobs/aep-senior-counsel-cybersecurity-ai-national-security-privacy-f2144f1?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-closing) · AEP · Columbus, OH · $137K-$178K a year · 1 more in the tables below
 - [More closing dates](#more-closing-dates)
+
+Jump to: [New in the last 3 days (8)](#new-in-the-last-3-days-8)
 
 **Newest free jobs**
 
-- [Counsel (Regulatory Electric Utility)](https://www.bellavego.com/jobs/aep-counsel-regulatory-electric-utility-1914596?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · AEP · Roanoke, VA +2 · posted Dec 28
+- [Counsel (Regulatory Electric Utility)](https://www.bellavego.com/jobs/aep-counsel-regulatory-electric-utility-1914596?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · AEP · Roanoke, VA +2 · $99K-$151K a year · posted Dec 28
 - [Assistant General Counsel - Subpoena Escalation Team - Vice President](https://www.bellavego.com/jobs/jpmorgan-chase-assistant-general-counsel-subpoena-escalation-team-vice-president-90c8ad0?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · JPMorgan Chase · Tampa, FL · posted Dec 28
-- [Counsel](https://www.bellavego.com/jobs/mainehousing-counsel-f3e0466?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · MaineHousing · Augusta, ME · posted Dec 28
-- [Conflicts Attorney - Lateral Conflicts](https://www.bellavego.com/jobs/simpson-thacher-conflicts-attorney-lateral-conflicts-10bd38f?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · Simpson Thacher · New York, NY · posted Dec 28
-- [Associate Senior Counsel](https://www.bellavego.com/jobs/travelers-associate-senior-counsel-09798bf?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · Travelers · Chantilly, VA · posted Dec 28
-
-**A free account opens 8 newer jobs now**, up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/law/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-new) or [the titles below](#new-in-the-last-3-days-8). Sign in with Google, no card.
+- [Counsel](https://www.bellavego.com/jobs/mainehousing-counsel-f3e0466?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · MaineHousing · Augusta, ME · $115K-$174K a year · posted Dec 28
+- [Conflicts Attorney - Lateral Conflicts](https://www.bellavego.com/jobs/simpson-thacher-conflicts-attorney-lateral-conflicts-10bd38f?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · Simpson Thacher · New York, NY · $175K-$215K a year · posted Dec 28
+- [Associate Senior Counsel](https://www.bellavego.com/jobs/travelers-associate-senior-counsel-09798bf?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · Travelers · Chantilly, VA · $123K-$204K a year · posted Dec 28
 
 **Closest lists:** [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
@@ -33,7 +31,7 @@ Jump to: [More closing dates](#more-closing-dates) · [New in the last 3 days (8
 
 **Employers with the most open roles:** Travelers (13), Allstate (9), JPMorgan Chase (9), NYLAG (9), Thomson Reuters (9), Earthjustice (8). 264 postings state pay and 18 state a closing date.
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/in-house-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/in-house-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -481,4 +479,4 @@ Membership adds the newest roles and up to two emails a day with roles that fit 
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/in-house-legal-jobs/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/in-house-legal-jobs/issues/new).
