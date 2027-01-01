@@ -2,7 +2,7 @@
 
 In-house counsel, legal operations and general counsel office roles at companies, banks and asset managers.
 
-**380 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/law/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-search).
+**380 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/law/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-account).** Free account with Google, no card. You need it to apply, and it shows the 8 newest roles here now ([titles](#new-in-the-last-3-days-8)).
 
@@ -26,12 +26,6 @@ Jump to: [New in the last 3 days (8)](#new-in-the-last-3-days-8)
 - [Associate Senior Counsel](https://www.bellavego.com/jobs/travelers-associate-senior-counsel-09798bf?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · Travelers · Chantilly, VA · $123K-$204K a year · posted Dec 28
 
 **Closest lists:** [Remote Legal Jobs](https://github.com/bellavego/remote-legal-jobs) · [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
-
-**413 open postings from 206 employers on our board** (388 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Travelers (13), Allstate (9), JPMorgan Chase (9), NYLAG (9), Thomson Reuters (9), Earthjustice (8). 264 postings state pay and 13 state a closing date.
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/in-house-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -445,9 +439,17 @@ These are the newest roles on our board. The employer shows here on the date giv
 | EPL & D&O Liability Claim Counsel | Glendale, CA +9 | 2+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=87d7bce&utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.locked-trial) |
 | Attorney IV | Wake County, NC | 4+ yrs | [Opens Jan 1](https://www.bellavego.com/law/experienced/general-counsel-in-house?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.locked) · [See it free](https://www.bellavego.com/sign-up?role=ab61478&utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.locked-trial) |
 
+## This list in numbers
+
+**413 open postings from 206 employers on our board** (388 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Travelers (13), Allstate (9), JPMorgan Chase (9), NYLAG (9), Thomson Reuters (9), Earthjustice (8). 264 postings state pay and 13 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/in-house-legal-jobs/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+
 ## How to read this list
 
-- Sources: employers' and recruiters' own career sites, read once a day. Closed postings drop off at the next update.
+- Sources: employers' own career sites, plus the job page of the National Association for Public Defense, read once a day. Closed postings drop off at the next update.
 - Class year comes from the posting. "(est.)" means our reader found no years of experience in the posting and we estimated them from the title and duties. Check the posting: some ask for more.
 - Pay is shown only when the posting states it, as a yearly figure (internship pay is converted to a yearly rate).
 
