@@ -25,7 +25,7 @@ Jump to: [New in the last 3 days (8)](#new-in-the-last-3-days-8)
 - [Conflicts Attorney - Lateral Conflicts](https://www.bellavego.com/jobs/simpson-thacher-conflicts-attorney-lateral-conflicts-10bd38f?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · Simpson Thacher · New York, NY · $175K-$215K a year · posted Dec 28
 - [Associate Senior Counsel](https://www.bellavego.com/jobs/travelers-associate-senior-counsel-09798bf?utm_source=github&utm_medium=list&utm_campaign=in-house-legal-jobs&utm_content=in-house-legal-jobs.top-free) · Travelers · Chantilly, VA · $123K-$204K a year · posted Dec 28
 
-**Closest lists:** [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
+**Closest lists:** [Remote Legal Jobs](https://github.com/bellavego/remote-legal-jobs) · [Compliance, Privacy and Risk Jobs](https://github.com/bellavego/compliance-risk-jobs) · [Law Firm Attorney Jobs](https://github.com/bellavego/law-firm-attorney-jobs)
 
 **413 open postings from 206 employers on our board** (388 different jobs; some are posted once per office).
 
